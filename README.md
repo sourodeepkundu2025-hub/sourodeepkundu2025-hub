@@ -7,13 +7,24 @@
 
 I like the point where a model becomes a system: when its data changes, its tools fail, its memory fills up, and someone still needs an answer they can inspect.
 
-My background connects machine-learning research, constrained computation and healthcare software engineering. I am pursuing an **M.Tech. in CSE at VIT Vellore**, alongside my work as an **SDE Apprentice in AI, Healthcare & Android at Philips**. My published work spans learning models and circuit transformation; my current research direction is **reliable agents, trustworthy evaluation and efficient LLM systems**.
+My background connects machine-learning research, constrained computation and healthcare software engineering. I am pursuing an **M.Tech. in CSE at VIT Vellore** (CGPA 9.28/10, Rank 3), alongside my work as an **SDE Apprentice in AI, Healthcare & Android at Philips R&D Bengaluru** (May 2026 – May 2027). My record spans eight peer-reviewed IEEE, Springer, and CRC papers (IEEE IC-SIT 2024 Best Paper), an accepted *Frontiers in Artificial Intelligence* article, eight CGPDTM-published Indian patent applications, and Indian Industrial Design 435501-001.
 
 I enjoy moving between the mathematics and the implementation: understanding an objective, building the mechanism, finding a stronger baseline, and tracing what broke. This page connects that work to code you can inspect, experiments with stated limits, and the research record behind it.
 
-[LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Google Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Sourodeep-Kundu) · [Email](mailto:sourodeepkundu9@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Google Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136) · [ResearchGate](https://www.researchgate.net/profile/Sourodeep-Kundu) · [Email](mailto:sourodeepkundu9@gmail.com)
 
-[Public labs](#public-engineering-labs) · [Published research](#selected-published-research) · [Research in progress](#research-in-progress) · [Experience](#selected-experience) · [Capabilities](#capabilities-with-an-evidence-trail)
+[Flagship repos](#flagship-open-source--research-artifacts) · [Public labs](#public-engineering-labs) · [Published research](#selected-published-research) · [Patents & design](#published-patent-applications--industrial-design) · [Research in progress](#research-in-progress) · [Experience](#selected-experience) · [Honors](#honors--competitive-programmes) · [Capabilities](#capabilities-with-an-evidence-trail)
+
+## Flagship open-source & research artifacts
+
+Verified public repositories publishing code, harnesses, and reproducible research artifacts:
+
+| Public repository | Scope & inspectable artifacts |
+| --- | --- |
+| **[academic-prose-humanizer](https://github.com/sourodeepkundu2025-hub/academic-prose-humanizer)** | Contract-driven 9-event LLM harness with 21-tool JSON-RPC 2.0 MCP server, declarative TOML hooks, SHA-256 locks, and stylometry checks. |
+| **[calframe-results-artifact](https://github.com/sourodeepkundu2025-hub/calframe-results-artifact)** | Sanitized three-QPU IBM Heron r2 benchmark results and Pauli-frame / OpenQASM 3 dynamic compilation artifacts for CalFrame & CalLeap. |
+| **[dequint-research](https://github.com/sourodeepkundu2025-hub/dequint-research)** | DEQUINT decentralized multicore quantum interconnect co-design (SeQUeNCe + Stim/PyMatching + bounded IBM Heron r2 verification). |
+| **[aura-q-data](https://github.com/sourodeepkundu2025-hub/aura-q-data)** | Curated intent benchmark and feasibility-aware QPU routing dataset with explicit abstention controls. |
 
 ## Public engineering labs
 
@@ -67,7 +78,10 @@ These existing application repositories remain separate from the new reference l
 
 ## Selected published research
 
-My publication record includes learning-model studies as well as earlier work on quantum-circuit connectivity and synthesis. Selected DOI-linked work:
+My publication record includes an accepted journal article, eight Crossref DOI-indexed IEEE/Springer/CRC papers, and a sole-authored Research Square preprint:
+
+- **HQFL-QNet: Hybrid Quantum Federated Learning with QCNN-AAE Representations and Tensor-Based Optimization** (*Accepted Journal Article*)<br>
+  Kalyanaraman P, Sourodeep Kundu (equal first authors), M. A. Abraham, K. Selvaraj, S. Selvaraj, Lokeshkumar R. Frontiers in Artificial Intelligence · Accepted 2026 (equal first author).
 
 - **[QEA-FAD: Quantum Enhanced Autoencoders for Anomaly Detection in Finance and Healthcare](https://doi.org/10.1109/NETCRYPT65877.2025.11102801)**<br>
   IEEE · NETCRYPT 2025. Registry publication year: 2025. First-listed author.
@@ -75,15 +89,34 @@ My publication record includes learning-model studies as well as earlier work on
 - **[QEFMLA-FIDO: Quantum Evolution Formulation for ML Advancement: Fidelity-Improved Data Optimization in Quantum-Classical Systems](https://doi.org/10.1109/AESPC63931.2024.10871986)**<br>
   IEEE · AESPC 2024. Registry publication year: 2024. First-listed author.
 
-- **[QLSTM4FM: Quantum Assisted Long Short-Term Memory Framework for Financial Market Trend Forecasting](https://doi.org/10.1109/IC-SIT63503.2024.10862667)**<br>
+- **[QLSTM4FM: Quantum Assisted Long Short-Term Memory Framework for Financial Market Trend Forecasting](https://doi.org/10.1109/IC-SIT63503.2024.10862667)** · [**Best Paper Award**](https://i24.ic-sit.in/best-paper/)<br>
   IEEE · IC-SIT 2024. Registry publication year: 2024. First-listed author.
 
 - **[Enhanced Quantum Circuit Layout Optimization: A 2D Nearest Neighbour Approach Leveraging K-Means Clustering and A* Swapping](https://doi.org/10.1007/978-981-95-0497-8_39)**<br>
   Springer · COMSYS 2024 proceedings · 2026. Registry publication year: 2026. Co-author.
 
-[Complete eight-work bibliography and co-author lists](PUBLICATIONS.md) · [Google Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en)
+- **[Q-PACT: Quantum-Parallel Agentic Coordination Toolkit](https://doi.org/10.21203/rs.3.rs-8492548/v1)** (*Preprint*)<br>
+  Sourodeep Kundu (sole author). Research Square Preprint · Jan 2026.
 
-Bibliographic titles and author identities were checked against Crossref. Proceedings/event years and publication years are kept distinct; this metadata check is not a reproduction or performance audit.
+[Complete eight-work DOI bibliography and co-author lists](PUBLICATIONS.md) · [Google Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136)
+
+Bibliographic titles and author identities for the eight DOI papers were checked against Crossref. Proceedings/event years and publication years are kept distinct; accepted journal articles and preprints are tracked separately.
+
+## Published patent applications & industrial design
+
+Verified against VIT IPR Cell records and Official Government of India CGPDTM Weekly Patent & Design Journals (published applications are NOT granted patents):
+
+| Application / Design No. | Title & focus | Official status & Gazette journal |
+| --- | --- | --- |
+| `202641123667` | **RetinaQ-SAGE** — Selective Measured-Reset Quantum Reservoir Processing in Longitudinal Retinal Response Forecasting | Published Indian Patent Application · 2026-10-23 (CGPDTM 43/2026) |
+| `202641115417` | **QRS-Capsule** — Method for Securing a Medical Image Using Quantum Syndrome-Control and Reversible Watermarking | Published Indian Patent Application · 2026-10-02 (CGPDTM 40/2026) |
+| `202641104991` | **NeuroQ-Wound** — Quantum-Orchestrated Diabetic Foot Ulcer Assessment, Risk Calibration & Reliability-Based Routing | Published Indian Patent Application · 2026-09-11 (CGPDTM 37/2026) |
+| `202641102793` | **Edge-RUL** — Budget-Calibrated Pre-Circuit Quantum Assistance for Edge Remaining-Useful-Life Estimation | Published Indian Patent Application · 2026-09-04 (CGPDTM 36/2026) |
+| `202641096866` | **HQFL-QNet** — Secure Quantum-Assisted Federated Learning Using QCNN-AAE Latent Compression & Tensor-PUBO Optimization | Published Indian Patent Application · 2026-08-14 (CGPDTM 33/2026) |
+| `202641089939` | **QL-GASNet** — Hybrid Quantum-Classical Leukemia Screening System with GAN, QSVM, QLSTM, Digital Twin & Explainable Diagnostics | Published Indian Patent Application · 2026-07-31 (CGPDTM 31/2026) |
+| `202641068186` | **DEQUINT** — Quantum Interconnect System for Multi-Core Quantum Processors | Published Indian Patent Application · 2026-06-05 (CGPDTM 23/2026) |
+| `202641067679` | **QC-GENScan** — Hybrid Quantum-Classical System for Automated Brain Tumor Screening | Published Indian Patent Application · 2026-06-05 (CGPDTM 23/2026) |
+| `435501-001` | **AI-SCOPE** — AI-Based Device for Detection of Sports Pressure Injuries (AI-SCOPE, KIIT-TBI) | Registered Indian Industrial Design · 2024-12-20 (Design Journal 51/2024) |
 
 ## Research in progress
 
@@ -91,10 +124,12 @@ Alongside the published work, these research threads are at manuscript or simula
 
 | Thread | Question / method focus | Current evidence class |
 | --- | --- | --- |
-| **QVoC** | Selective hybrid inference with patient-disjoint evaluation and classical/neural early-exit controls; IBM circuit studies have separate scope. | Research manuscript |
-| **HQFL-QNet** | Compressed-feature federated learning and QUBO selection with heterogeneous-client controls. | Research manuscript |
-| **DEQUINT** | Entanglement, teleportation and multicore wireless interconnect simulation. | Research manuscript / simulation |
-| **QML-AURA / AURA-Q** | Resource allocation and feasible processor selection using QUBO/QAOA, fairness constraints and classical fallback. | Simulation research |
+| **DEQUINT** | Decentralized multicore quantum interconnect co-design (SeQUeNCe + Stim/PyMatching + bounded IBM Heron r2 verification; public repo dequint-research). | Submitted to Springer Nature / npj Quantum Information (Dec 2026) |
+| **QC-GENScan v2** | Leak-proof uncertainty-gated neuro-oncology screening across public glioma/MRI cohorts (ICSDP 2025 Track-5 Best Paper recognition). | Under editorial assignment, Frontiers in Digital Health (Dec 2026) |
+| **QML-AURA** | Fairness-constrained quantum, cloud & edge resource allocation via QUBO/QAOA and classical fallbacks. | Under review, Expert Systems with Applications |
+| **Trusted AI Code & Fairness** | Short-budget Learn-Then-Test code verification (12,130 samples) & proxy-robust Simplex-LP fairness auditing (29,306 records). | Under review, Amazon Trusted AI Symposium 2027 (two posters) |
+| **CalFrame & CalLeap** | Calibration-aware Pauli-frame & OpenQASM 3 dynamic compilation benchmarked across three IBM Heron r2 chips (calframe-results-artifact). | Submission-ready Q1 manuscripts |
+| **QVoC** | Selective hybrid leukemia inference with patient-disjoint cross-fitting and isolated IBM Quantum noise studies. | Active journal manuscript |
 
 The public labs above are independent reference work, not the original implementations of these manuscripts. Manuscript and simulation status is retained so existing research is not mistaken for additional published results.
 
@@ -102,30 +137,42 @@ The public labs above are independent reference work, not the original implement
 
 | Period | Context | Work focus |
 | --- | --- | --- |
-| May 2026–present | **Philips R&D / AM&D** — SDE Apprentice — AI, Healthcare & Android | Android/Bluetooth/service recovery and AI/document/retrieval tooling; public summaries describe transferable engineering, not employer source or product ownership. |
-| Sep 2025–May 2026 | **C-DAC Chennai** — Research internship | Quantum/cloud/edge scheduling and resource-selection research; simulation and feasibility constraints, not live multi-QPU deployment. |
-| Feb–Jul 2025 | **Recruit CRM** — CS Associate | API workflows, onboarding automation, chatbots and customer-support engineering. |
-| May–Jul 2024 | **IIT Guwahati · MARS Lab** — Summer Research Intern | SeQUeNCe-based multicore quantum-interconnect modelling, qubit management, entanglement and teleportation simulation. |
-| May–Jun 2023 | **IIEST Shibpur** — Research internship | C++/Python circuit synthesis, qubit ordering, SWAP reduction and look-ahead mapping in simulation. |
+| May 2026–May 2027 | **Philips R&D / AM&D, Bengaluru** — SDE Apprentice — AI, Healthcare & Android | Android/Bluetooth/JNI/AIDL cardiac telemetry, IEC 62304 traceability, and grounded RAG/MCP/document engineering; public summaries describe transferable engineering, not employer source. |
+| Sep 2025–May 2026 | **C-DAC Chennai** — Quantum Cloud & Edge Computing Intern | Quantum/cloud/edge scheduling (CUDA-Q, QUBO/QAOA, fairness constraints) and sole-authored Q-PACT Research Square preprint in simulation. |
+| Nov–Dec 2025 | **I4C, Ministry of Home Affairs** — Cyber Threat Intelligence Analyst Intern | Prototyped LangChain cyber-investigation workflows alongside network security, OSINT, deepfake detection, and digital forensics. |
+| Jul–Aug 2025 | **QWorld (International)** — QIntern 2025 Research Fellow (Project 14) | Researched parameterized quantum neural network resource allocation and empirical scaling. |
+| Feb–Jul 2025 | **Recruit CRM, USA (Remote)** — Customer Success & Automation Associate | Workato, Zapier, and Jira-Intercom API automation workflows and onboarding chatbots across HNA, LATAM, and Europe. |
+| May–Jul 2024 | **IIT Guwahati · MARS Lab** — Summer Research Intern | Extended SeQUeNCe for 4x4 wireless quantum interconnects, entanglement routing, and teleportation simulation. |
+| May–Jun 2023 | **IIEST Shibpur · School of VLSI** — Summer Research Intern | C++/Python 2D quantum circuit placement and look-ahead SWAP routing, launching five published papers. |
 
 <details>
 <summary>Additional research contexts and education</summary>
 
 | Period | Context | Work focus |
 | --- | --- | --- |
-| Nov 2024–Feb 2025 | **IIT Bombay · LOQM** — Research internship account | Programmable photonics and waveguide research; optics-informed neural learning was a proposed direction, not a built photonic processor. |
-| Jun–Jul 2024 | **NIT Silchar · S.N. Bose programme** — Summer research intern | Tensor-network structures and hybrid QML study using Qiskit/PennyLane; the programme is not an appointment at S.N. Bose National Centre. |
-| 2024 | **IISER Bhopal** — QML research internship | Generative quantum models, Qiskit and error-correction study; year-only date retained from the current career record. |
-| Dec 2023–Jan 2024 | **IIT Patna** — SERB-supported project associate account | Quantum-neuromorphic computing and QKD/secure-communication protocol study. |
+| Nov 2024–Feb 2025 | **IIT Bombay · LOQM** — Research Intern | Modeled multimode waveguides in KLayout/gdsfactory and proposed Optics-Informed Neural Networks. |
+| Sep 2024–Jan 2025 | **AI-SCOPE, KIIT-TBI** — Co-Founder & CTO | Built sports-biomechanics analytics venture and designed pressure-injury detection device registered as Indian Design 435501-001. |
+| Aug–Oct 2024 | **Creed&Bear, UAE (Remote)** — Quantum Computing Intern | Quantum portfolio forecasting and D-Wave Ocean annealing feature-selection pipelines. |
+| Jun–Jul 2024 | **NIT Silchar · S.N. Bose programme** — Summer Research Intern | MPS, PEPS, and MERA tensor-network modeling and QML study in Qiskit/PennyLane (not an appointment at S.N. Bose National Centre). |
+| 2024 | **IISER Bhopal** — QML Research Intern | Generative quantum models and quantum error mitigation in Qiskit; year-only date retained from the career record. |
+| Dec 2023–Jan 2024 | **IIT Patna** — ANRF (SERB) Project Associate | SERB-supported quantum-neuromorphic architectures and QKD protocol research. |
 
-- M.Tech. Computer Science Engineering (Core), VIT Vellore · 2025–2027 · ongoing
-- B.Tech. Computer Science Engineering, KIIT · 2021–2025
+- M.Tech. Computer Science Engineering (Core), VIT Vellore · 2025–2027 (ongoing, exp. Jun 2027) · CGPA 9.28/10 (Dept. Rank 3, Chancellor's Merit List)
+- B.Tech. Computer Science Engineering, KIIT DU · 2021–2025 · CGPA 8.08/10
 
 This is selected career context, not a claim that the public labs are institutional projects or endorsements. Offers and selections that did not become attended roles are not represented as completed experience.
 
 </details>
 
 [Extended research and career overview](CAREER_RECORD.md)
+
+## Honors & competitive programmes
+
+- **Google Antigravity Scientific Research Access Program (Nov 2026):** Selected for competitive scientific research access supporting frontier AI and quantum computing studies.
+- **[IEEE IC-SIT 2024 Best Paper Award](https://i24.ic-sit.in/best-paper/):** Awarded for QLSTM4FM financial trend forecasting (IEEE Xplore DOI 10.1109/IC-SIT63503.2024.10862667).
+- **ICSDP 2025 Track-5 Best Paper Recognition:** Recognized for QC-GENScan neuro-oncology screening study.
+- **Samsung Scholar (Grade II):** IISc, Synopsys & Samsung ISWDP Cohort 7 — completed Levels 1–2 with 92% distinction.
+- **VIT Vellore Dept. Rank 3 & Chancellor's Merit List:** M.Tech. CSE Core CGPA 9.28/10 (ongoing, expected Jun 2027).
 
 ## Capabilities with an evidence trail
 
@@ -146,6 +193,6 @@ This is selected career context, not a claim that the public labs are institutio
 
 I'm interested in research conversations and collaborations around **reliable AI systems, evaluation and efficient learning/inference**. A careful failure analysis, a stronger baseline or a well-designed experiment is a good place to start.
 
-[Email](mailto:sourodeepkundu9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en)
+[Email](mailto:sourodeepkundu9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136)
 
-<sub>Source-linked work, not a badge wall. [Visual provenance](VISUAL_SOURCES.md) · [Maintain from any machine](OPERATIONS.md) · Updated 2026-10-20.</sub>
+<sub>Source-linked work, not a badge wall. [Visual provenance](VISUAL_SOURCES.md) · [Maintain from any machine](OPERATIONS.md) · Updated 2026-12-12.</sub>
