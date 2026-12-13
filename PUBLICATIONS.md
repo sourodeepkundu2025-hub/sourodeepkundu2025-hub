@@ -1,6 +1,6 @@
 # Publications
 
-Eight DOI-linked works from the curated career record. Each title and author list below matched the Crossref works record on 2026-12-12. A resolved DOI establishes bibliographic identity, not a new review of methods, results, authorship contributions or research novelty.
+Eight DOI-linked works from the curated career record. Each title and author list below matched the Crossref works record on 2026-12-13. A resolved DOI establishes bibliographic identity, not a new review of methods, results, authorship contributions or research novelty.
 
 ## 1. Enhanced Quantum Circuit Layout Optimization: A 2D Nearest Neighbour Approach Leveraging K-Means Clustering and A* Swapping
 

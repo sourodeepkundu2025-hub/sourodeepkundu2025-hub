@@ -23,7 +23,8 @@ Verified public repositories publishing code, harnesses, and reproducible resear
 | --- | --- |
 | **[academic-prose-humanizer](https://github.com/sourodeepkundu2025-hub/academic-prose-humanizer)** | Contract-driven 9-event LLM harness with 21-tool JSON-RPC 2.0 MCP server, declarative TOML hooks, SHA-256 locks, and stylometry checks. |
 | **[calframe-results-artifact](https://github.com/sourodeepkundu2025-hub/calframe-results-artifact)** | Sanitized three-QPU IBM Heron r2 benchmark results and Pauli-frame / OpenQASM 3 dynamic compilation artifacts for CalFrame & CalLeap. |
-| **[dequint-research](https://github.com/sourodeepkundu2025-hub/dequint-research)** | DEQUINT decentralized multicore quantum interconnect co-design (SeQUeNCe + Stim/PyMatching + bounded IBM Heron r2 verification). |
+| **[dequint-modular-interconnect](https://github.com/sourodeepkundu2025-hub/dequint-modular-interconnect)** | Confirmatory modular quantum interconnect engines, Stim/PyMatching decoded surface-code QEC benchmarks, sanitized IBM Heron r2 dynamic-circuit counts, and Source Data tables. |
+| **[dequint-research](https://github.com/sourodeepkundu2025-hub/dequint-research)** | DEQUINT baseline discrete-event SeQUeNCe 1.3.0 simulation archive, native photonic checks, and 1,258 hash-pinned lineage records. |
 | **[aura-q-data](https://github.com/sourodeepkundu2025-hub/aura-q-data)** | Curated intent benchmark and feasibility-aware QPU routing dataset with explicit abstention controls. |
 
 ## Public engineering labs
@@ -124,7 +125,7 @@ Alongside the published work, these research threads are at manuscript or simula
 
 | Thread | Question / method focus | Current evidence class |
 | --- | --- | --- |
-| **DEQUINT** | Decentralized multicore quantum interconnect co-design (SeQUeNCe + Stim/PyMatching + bounded IBM Heron r2 verification; public repo dequint-research). | Submitted to Springer Nature / npj Quantum Information (Dec 2026) |
+| **DEQUINT** | Decentralized multicore quantum interconnect co-design (SeQUeNCe + Stim/PyMatching + bounded IBM Heron r2 verification; public repos dequint-modular-interconnect & dequint-research). | Submitted to Springer Nature / npj Quantum Information (Dec 2026) |
 | **QC-GENScan v2** | Leak-proof uncertainty-gated neuro-oncology screening across public glioma/MRI cohorts (ICSDP 2025 Track-5 Best Paper recognition). | Under editorial assignment, Frontiers in Digital Health (Dec 2026) |
 | **QML-AURA** | Fairness-constrained quantum, cloud & edge resource allocation via QUBO/QAOA and classical fallbacks. | Under review, Expert Systems with Applications |
 | **Trusted AI Code & Fairness** | Short-budget Learn-Then-Test code verification (12,130 samples) & proxy-robust Simplex-LP fairness auditing (29,306 records). | Under review, Amazon Trusted AI Symposium 2027 (two posters) |
@@ -195,4 +196,4 @@ I'm interested in research conversations and collaborations around **reliable AI
 
 [Email](mailto:sourodeepkundu9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136)
 
-<sub>Source-linked work, not a badge wall. [Visual provenance](VISUAL_SOURCES.md) · [Maintain from any machine](OPERATIONS.md) · Updated 2026-12-12.</sub>
+<sub>Source-linked work, not a badge wall. [Visual provenance](VISUAL_SOURCES.md) · [Maintain from any machine](OPERATIONS.md) · Updated 2026-12-13.</sub>

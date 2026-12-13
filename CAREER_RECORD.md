@@ -33,7 +33,7 @@ Dates and roles are curated from the supplied career record, not newly authentic
 
 ### DEQUINT
 
-Decentralized multicore quantum interconnect co-design (SeQUeNCe + Stim/PyMatching + bounded IBM Heron r2 verification; public repo dequint-research).
+Decentralized multicore quantum interconnect co-design (SeQUeNCe + Stim/PyMatching + bounded IBM Heron r2 verification; public repos dequint-modular-interconnect & dequint-research).
 
 Status: Submitted to Springer Nature / npj Quantum Information (Dec 2026).
 
