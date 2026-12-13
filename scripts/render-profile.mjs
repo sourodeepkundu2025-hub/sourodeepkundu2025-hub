@@ -12,6 +12,9 @@ const selected=d.showcase.selectedPublicationDois.map(publication);
 const strong=experiment.summary["step-retry"],checkpoint=experiment.summary["checkpoint-budget"];
 const percent=value=>(100*value).toFixed(1)+"%";
 const workRows=d.existingProjects.map(p=>`| [${p.name}](${repo(p.repo)}) | ${p.detail} |`).join("\n");
+const flagshipRows=(d.flagshipPublicRepos||[]).map(p=>`| **[${p.name}](${repo(p.repo)})** | ${p.detail} |`).join("\n");
+const patentRows=(d.patentsAndDesign||[]).map(p=>`| \`${p.appNo}\` | **${p.codename}** — ${p.title} | ${p.kind} · ${p.published} (${p.journal}) |`).join("\n");
+const honorBullets=(d.honors||[]).map(h=>`- **${h.url?`[${h.name}](${h.url})`:h.name}:** ${h.detail}`).join("\n");
 const experienceRows=items=>items.map(e=>`| ${e.when} | **${e.where}** — ${e.role} | ${e.work} |`).join("\n");
 const readme=`<!-- Generated from content/profile.json, checked metadata and scripts/render-profile.mjs. -->
 # Hey, I'm Sourodeep 👋
@@ -22,13 +25,21 @@ const readme=`<!-- Generated from content/profile.json, checked metadata and scr
 
 ${d.showcase.voice}
 
-My background connects machine-learning research, constrained computation and healthcare software engineering. I am pursuing an **M.Tech. in CSE at VIT Vellore**, alongside my work as an **SDE Apprentice in AI, Healthcare & Android at Philips**. My published work spans learning models and circuit transformation; my current research direction is **reliable agents, trustworthy evaluation and efficient LLM systems**.
+My background connects machine-learning research, constrained computation and healthcare software engineering. I am pursuing an **M.Tech. in CSE at VIT Vellore** (CGPA 9.28/10, Rank 3), alongside my work as an **SDE Apprentice in AI, Healthcare & Android at Philips R&D Bengaluru** (May 2026 – May 2027). My record spans eight peer-reviewed IEEE, Springer, and CRC papers (IEEE IC-SIT 2024 Best Paper), an accepted *Frontiers in Artificial Intelligence* article, eight CGPDTM-published Indian patent applications, and Indian Industrial Design 435501-001.
 
 I enjoy moving between the mathematics and the implementation: understanding an objective, building the mechanism, finding a stronger baseline, and tracing what broke. This page connects that work to code you can inspect, experiments with stated limits, and the research record behind it.
 
-[LinkedIn](${d.links.linkedin}) · [Google Scholar](${d.links.scholar}) · [ResearchGate](${d.links.researchgate}) · [Email](${d.links.email})
+[LinkedIn](${d.links.linkedin}) · [Google Scholar](${d.links.scholar}) · [ORCID](${d.links.orcid}) · [ResearchGate](${d.links.researchgate}) · [Email](${d.links.email})
 
-[Public labs](#public-engineering-labs) · [Published research](#selected-published-research) · [Research in progress](#research-in-progress) · [Experience](#selected-experience) · [Capabilities](#capabilities-with-an-evidence-trail)
+[Flagship repos](#flagship-open-source--research-artifacts) · [Public labs](#public-engineering-labs) · [Published research](#selected-published-research) · [Patents & design](#published-patent-applications--industrial-design) · [Research in progress](#research-in-progress) · [Experience](#selected-experience) · [Honors](#honors--competitive-programmes) · [Capabilities](#capabilities-with-an-evidence-trail)
+
+## Flagship open-source & research artifacts
+
+Verified public repositories publishing code, harnesses, and reproducible research artifacts:
+
+| Public repository | Scope & inspectable artifacts |
+| --- | --- |
+${flagshipRows}
 
 ## Public engineering labs
 
@@ -80,14 +91,28 @@ These existing application repositories remain separate from the new reference l
 
 ## Selected published research
 
-My publication record includes learning-model studies as well as earlier work on quantum-circuit connectivity and synthesis. Selected DOI-linked work:
+My publication record includes an accepted journal article, eight Crossref DOI-indexed IEEE/Springer/CRC papers, and a sole-authored Research Square preprint:
 
-${selected.map(p=>`- **[${p.title}](https://doi.org/${p.doi})**<br>
+- **${d.acceptedJournal.title}** (*Accepted Journal Article*)<br>
+  ${d.acceptedJournal.authors}. ${d.acceptedJournal.venue}.
+
+${selected.map(p=>`- **[${p.title}](https://doi.org/${p.doi})**${p.doi==="10.1109/IC-SIT63503.2024.10862667"?` · [**Best Paper Award**](${d.links.bestPaper})`:""}<br>
   ${p.venue}. Registry publication year: ${year(p.doi)}. ${bibliography.publications.find(m=>m.doi===p.doi).authors[0]===d.name?"First-listed author.":"Co-author."}`).join("\n\n")}
 
-[Complete eight-work bibliography and co-author lists](PUBLICATIONS.md) · [Google Scholar](${d.links.scholar})
+- **[${d.preprint.title}](https://doi.org/${d.preprint.doi})** (*Preprint*)<br>
+  ${d.preprint.authors}. ${d.preprint.venue}.
 
-Bibliographic titles and author identities were checked against Crossref. Proceedings/event years and publication years are kept distinct; this metadata check is not a reproduction or performance audit.
+[Complete eight-work DOI bibliography and co-author lists](PUBLICATIONS.md) · [Google Scholar](${d.links.scholar}) · [ORCID](${d.links.orcid})
+
+Bibliographic titles and author identities for the eight DOI papers were checked against Crossref. Proceedings/event years and publication years are kept distinct; accepted journal articles and preprints are tracked separately.
+
+## Published patent applications & industrial design
+
+Verified against VIT IPR Cell records and Official Government of India CGPDTM Weekly Patent & Design Journals (published applications are NOT granted patents):
+
+| Application / Design No. | Title & focus | Official status & Gazette journal |
+| --- | --- | --- |
+${patentRows}
 
 ## Research in progress
 
@@ -103,14 +128,14 @@ The public labs above are independent reference work, not the original implement
 
 | Period | Context | Work focus |
 | --- | --- | --- |
-${experienceRows([0,1,2,4,8].map(i=>d.showcase.experience[i]))}
+${experienceRows([0,1,2,3,4,8,12].map(i=>d.showcase.experience[i]))}
 
 <details>
 <summary>Additional research contexts and education</summary>
 
 | Period | Context | Work focus |
 | --- | --- | --- |
-${experienceRows([3,5,6,7].map(i=>d.showcase.experience[i]))}
+${experienceRows([5,6,7,9,10,11].map(i=>d.showcase.experience[i]))}
 
 ${d.education.map(e=>"- "+e).join("\n")}
 
@@ -119,6 +144,10 @@ This is selected career context, not a claim that the public labs are institutio
 </details>
 
 [Extended research and career overview](CAREER_RECORD.md)
+
+## Honors & competitive programmes
+
+${honorBullets}
 
 ## Capabilities with an evidence trail
 
@@ -135,7 +164,7 @@ ${d.showcase.capabilities.map(c=>`| **${c.name}** | ${c.mechanism} | [${c.eviden
 
 I'm interested in research conversations and collaborations around **reliable AI systems, evaluation and efficient learning/inference**. A careful failure analysis, a stronger baseline or a well-designed experiment is a good place to start.
 
-[Email](${d.links.email}) · [LinkedIn](${d.links.linkedin}) · [Scholar](${d.links.scholar})
+[Email](${d.links.email}) · [LinkedIn](${d.links.linkedin}) · [Scholar](${d.links.scholar}) · [ORCID](${d.links.orcid})
 
 <sub>Source-linked work, not a badge wall. [Visual provenance](VISUAL_SOURCES.md) · [Maintain from any machine](OPERATIONS.md) · Updated ${d.updated}.</sub>
 `;
@@ -163,15 +192,27 @@ ${d.research.map(r=>`### ${r.name}\n\n${r.detail}\n\nStatus: ${r.status}.\n`).jo
 
 ## Publications
 
+- **${d.acceptedJournal.title}**. ${d.acceptedJournal.venue}.
 ${d.publications.map(p=>`- **${p.title}**. ${p.venue}. [DOI](https://doi.org/${p.doi}).`).join("\n")}
+- **${d.preprint.title}**. ${d.preprint.venue}. [DOI](https://doi.org/${d.preprint.doi}).
 
-[Complete bibliography, registry dates and co-authors](PUBLICATIONS.md). These eight publication identities are separate from manuscripts and preprints.
+[Complete bibliography, registry dates and co-authors](PUBLICATIONS.md). The eight Crossref DOI works are tracked alongside the accepted *Frontiers in AI* article and *Research Square* preprint.
+
+## Published patent applications & industrial design
+
+| Application / Design No. | Title & focus | Official status & Gazette journal |
+| --- | --- | --- |
+${patentRows}
+
+## Honors & competitive programmes
+
+${honorBullets}
 
 ## Record maintenance
 
 ${d.sourceNote}
 
-Generated from \`content/profile.json\`. Bibliographic identity was refreshed separately against Crossref; exact contribution allocations, scientific results and credential authenticity are not established by metadata. Private career packages, proofs, patents and employer implementations are not published here.
+Generated from \`content/profile.json\`. Bibliographic identity was refreshed separately against Crossref; patent application numbers and publication dates match Official Government of India CGPDTM Weekly Gazette records (published applications are not granted patents). Private career packages and employer implementations are not published here.
 `;
 const publications=`# Publications
 
