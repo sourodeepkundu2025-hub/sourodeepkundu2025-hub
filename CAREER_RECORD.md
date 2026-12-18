@@ -70,7 +70,7 @@ Status: Active journal manuscript.
 
 ## Publications
 
-- **HQFL-QNet: Hybrid Quantum Federated Learning with QCNN-AAE Representations and Tensor-Based Optimization**. Frontiers in Artificial Intelligence · Accepted 2026 (equal first author).
+- **HQFL-QNet: Hybrid Quantum Federated Learning with QCNN-AAE Representations and Tensor-Based Optimization**. Frontiers in Artificial Intelligence · Vol. 9, Art. 1932714 · 2026 (equal first author). [DOI](https://doi.org/10.3389/frai.2026.1932714).
 - **Enhanced Quantum Circuit Layout Optimization: A 2D Nearest Neighbour Approach Leveraging K-Means Clustering and A* Swapping**. Springer · COMSYS 2024 proceedings · 2026. [DOI](https://doi.org/10.1007/978-981-95-0497-8_39).
 - **QEA-FAD: Quantum Enhanced Autoencoders for Anomaly Detection in Finance and Healthcare**. IEEE · NETCRYPT 2025. [DOI](https://doi.org/10.1109/NETCRYPT65877.2025.11102801).
 - **A 2D Transformation Technique for Nearest Neighbor Realization of Quantum Circuits**. Springer · VDAT 2023 · online 2024. [DOI](https://doi.org/10.1007/978-981-97-5269-0_23).

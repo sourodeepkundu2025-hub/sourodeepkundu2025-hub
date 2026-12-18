@@ -11,7 +11,7 @@ My background connects machine-learning research, constrained computation and he
 
 I enjoy moving between the mathematics and the implementation: understanding an objective, building the mechanism, finding a stronger baseline, and tracing what broke. This page connects that work to code you can inspect, experiments with stated limits, and the research record behind it.
 
-[LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Google Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136) · [ResearchGate](https://www.researchgate.net/profile/Sourodeep-Kundu) · [Email](mailto:sourodeepkundu9@gmail.com)
+[Portfolio Hub](https://sourodeepkundu2025-hub.github.io/) · [Formal Portfolio](https://sourodeepkundu2025-hub.github.io/formal-portfolio/) · [Visual Portfolio](https://sourodeepkundu2025-hub.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Google Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136) · [ResearchGate](https://www.researchgate.net/profile/Sourodeep-Kundu) · [Email](mailto:sourodeepkundu9@gmail.com)
 
 [Flagship repos](#flagship-open-source--research-artifacts) · [Public labs](#public-engineering-labs) · [Published research](#selected-published-research) · [Patents & design](#published-patent-applications--industrial-design) · [Research in progress](#research-in-progress) · [Experience](#selected-experience) · [Honors](#honors--competitive-programmes) · [Capabilities](#capabilities-with-an-evidence-trail)
 
@@ -21,6 +21,9 @@ Verified public repositories publishing code, harnesses, and reproducible resear
 
 | Public repository | Scope & inspectable artifacts |
 | --- | --- |
+| **[wandfuse](https://github.com/sourodeepkundu2025-hub/wandfuse)** | Rust hybrid retrieval engine: Block-Max WAND BM25+ + FP32/SQ8/BQ1 HNSW + zero-ML Entropy-Dispersion Adaptive Fusion (EDAF) + Anytime SLA latency controller. |
+| **[quantcascade](https://github.com/sourodeepkundu2025-hub/quantcascade)** | Rust multi-precision (FP32/FP16/INT8/INT4) quantized ColBERT MaxSim + MarginMSE-distilled cross-interaction cascade reranker with 3D Pareto frontier evaluator. |
+| **[rc-cite](https://github.com/sourodeepkundu2025-hub/rc-cite)** | Rust successor to Evidence Gate Lab: D4/D5 numeric/unit/inequality/negation hard veto, hybrid semantic verifier, conflict detection, Split-Conformal Risk-Controlled abstention (RC-Cite), and stdio MCP server. |
 | **[academic-prose-humanizer](https://github.com/sourodeepkundu2025-hub/academic-prose-humanizer)** | Contract-driven 9-event LLM harness with 21-tool JSON-RPC 2.0 MCP server, declarative TOML hooks, SHA-256 locks, and stylometry checks. |
 | **[calframe-results-artifact](https://github.com/sourodeepkundu2025-hub/calframe-results-artifact)** | Sanitized three-QPU IBM Heron r2 benchmark results and Pauli-frame / OpenQASM 3 dynamic compilation artifacts for CalFrame & CalLeap. |
 | **[dequint-modular-interconnect](https://github.com/sourodeepkundu2025-hub/dequint-modular-interconnect)** | Confirmatory modular quantum interconnect engines, Stim/PyMatching decoded surface-code QEC benchmarks, sanitized IBM Heron r2 dynamic-circuit counts, and Source Data tables. |
@@ -81,8 +84,8 @@ These existing application repositories remain separate from the new reference l
 
 My publication record includes an accepted journal article, eight Crossref DOI-indexed IEEE/Springer/CRC papers, and a sole-authored Research Square preprint:
 
-- **HQFL-QNet: Hybrid Quantum Federated Learning with QCNN-AAE Representations and Tensor-Based Optimization** (*Accepted Journal Article*)<br>
-  Kalyanaraman P, Sourodeep Kundu (equal first authors), M. A. Abraham, K. Selvaraj, S. Selvaraj, Lokeshkumar R. Frontiers in Artificial Intelligence · Accepted 2026 (equal first author).
+- **[HQFL-QNet: Hybrid Quantum Federated Learning with QCNN-AAE Representations and Tensor-Based Optimization](https://doi.org/10.3389/frai.2026.1932714)** (*Peer-Reviewed Journal Article*)<br>
+  Kalyanaraman P, Sourodeep Kundu (equal first authors), M. A. Abraham, K. Selvaraj, S. Selvaraj, Lokeshkumar R. Frontiers in Artificial Intelligence · Vol. 9, Art. 1932714 · 2026 (equal first author).
 
 - **[QEA-FAD: Quantum Enhanced Autoencoders for Anomaly Detection in Finance and Healthcare](https://doi.org/10.1109/NETCRYPT65877.2025.11102801)**<br>
   IEEE · NETCRYPT 2025. Registry publication year: 2025. First-listed author.
@@ -185,15 +188,15 @@ This is selected career context, not a claim that the public labs are institutio
 | **Dependable software** | Android/service lifecycle, Bluetooth integration, API workflows and observable recovery. | [Professional context and owned public application repositories](CAREER_RECORD.md). Career summary; employer implementations remain private. |
 | **Architecture and constrained computation** | Connectivity, mapping, resource accounting and explicit logical/physical state. | [Circuit Route Lab and published circuit-transformation work](https://github.com/sourodeepkundu2025-hub/circuit-route-lab). Educational baseline + publications; no optimality/hardware claim. |
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=dark&amp;perline=9"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=light&amp;perline=9" alt="Python, PyTorch, TensorFlow, C++, Java, Android, Docker, Git and Linux" height="48"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=dark&amp;perline=10"><img src="https://skillicons.dev/icons?i=rust,python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=light&amp;perline=10" alt="Rust, Python, PyTorch, TensorFlow, C++, Java, Android, Docker, Git and Linux" height="48"></picture>
 
-**Languages / systems:** Python, C++, Java, TypeScript, SQL, Android, APIs and Git-based CI/CD.<br>
+**Languages / systems:** Rust, Python, C++, Java, TypeScript, SQL, Android, APIs and Git-based CI/CD.<br>
 **Models / research:** PyTorch, TensorFlow, scikit-learn, OpenCV, Qiskit, PennyLane and SeQUeNCe. Framework familiarity is not a substitute for a measured result.
 
 ## Compare notes or build together
 
 I'm interested in research conversations and collaborations around **reliable AI systems, evaluation and efficient learning/inference**. A careful failure analysis, a stronger baseline or a well-designed experiment is a good place to start.
 
-[Email](mailto:sourodeepkundu9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136)
+[Portfolio Hub](https://sourodeepkundu2025-hub.github.io/) · [Formal Portfolio](https://sourodeepkundu2025-hub.github.io/formal-portfolio/) · [Visual Portfolio](https://sourodeepkundu2025-hub.github.io/portfolio/) · [Email](mailto:sourodeepkundu9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sourodeep-kundu-460b69270/) · [Scholar](https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-1249-7136)
 
 <sub>Source-linked work, not a badge wall. [Visual provenance](VISUAL_SOURCES.md) · [Maintain from any machine](OPERATIONS.md) · Updated 2026-12-13.</sub>

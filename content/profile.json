@@ -16,6 +16,7 @@
     "researchgate": "https://www.researchgate.net/profile/Sourodeep-Kundu",
     "orcid": "https://orcid.org/0009-0001-1249-7136",
     "bestPaper": "https://i24.ic-sit.in/best-paper/",
+    "rootPortfolio": "https://sourodeepkundu2025-hub.github.io/",
     "formalPortfolio": "https://sourodeepkundu2025-hub.github.io/formal-portfolio/",
     "visualPortfolio": "https://sourodeepkundu2025-hub.github.io/portfolio/"
   },
@@ -23,7 +24,7 @@
     {
       "title": "Software & dependable systems",
       "detail": "Android, Bluetooth, Java/native interfaces, lifecycle and recovery design; full-stack APIs and CI/CD.",
-      "tools": "Python · Java · TypeScript · SQL · Android · FastAPI · React"
+      "tools": "Rust · Python · Java · TypeScript · SQL · Android · FastAPI · React"
     },
     {
       "title": "Agentic AI & LLMOps",
@@ -279,6 +280,21 @@
   },
   "flagshipPublicRepos": [
     {
+      "name": "wandfuse",
+      "repo": "wandfuse",
+      "detail": "Rust hybrid retrieval engine: Block-Max WAND BM25+ + FP32/SQ8/BQ1 HNSW + zero-ML Entropy-Dispersion Adaptive Fusion (EDAF) + Anytime SLA latency controller."
+    },
+    {
+      "name": "quantcascade",
+      "repo": "quantcascade",
+      "detail": "Rust multi-precision (FP32/FP16/INT8/INT4) quantized ColBERT MaxSim + MarginMSE-distilled cross-interaction cascade reranker with 3D Pareto frontier evaluator."
+    },
+    {
+      "name": "rc-cite",
+      "repo": "rc-cite",
+      "detail": "Rust successor to Evidence Gate Lab: D4/D5 numeric/unit/inequality/negation hard veto, hybrid semantic verifier, conflict detection, Split-Conformal Risk-Controlled abstention (RC-Cite), and stdio MCP server."
+    },
+    {
       "name": "academic-prose-humanizer",
       "repo": "academic-prose-humanizer",
       "detail": "Contract-driven 9-event LLM harness with 21-tool JSON-RPC 2.0 MCP server, declarative TOML hooks, SHA-256 locks, and stylometry checks."
@@ -307,8 +323,9 @@
   "acceptedJournal": {
     "title": "HQFL-QNet: Hybrid Quantum Federated Learning with QCNN-AAE Representations and Tensor-Based Optimization",
     "authors": "Kalyanaraman P, Sourodeep Kundu (equal first authors), M. A. Abraham, K. Selvaraj, S. Selvaraj, Lokeshkumar R",
-    "venue": "Frontiers in Artificial Intelligence · Accepted 2026 (equal first author)",
-    "status": "Accepted peer-reviewed journal article (DOI pending publisher typesetting)"
+    "venue": "Frontiers in Artificial Intelligence · Vol. 9, Art. 1932714 · 2026 (equal first author)",
+    "doi": "10.3389/frai.2026.1932714",
+    "status": "Peer-reviewed journal article (accepted & online 2026)"
   },
   "preprint": {
     "title": "Q-PACT: Quantum-Parallel Agentic Coordination Toolkit",

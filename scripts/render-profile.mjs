@@ -29,7 +29,7 @@ My background connects machine-learning research, constrained computation and he
 
 I enjoy moving between the mathematics and the implementation: understanding an objective, building the mechanism, finding a stronger baseline, and tracing what broke. This page connects that work to code you can inspect, experiments with stated limits, and the research record behind it.
 
-[LinkedIn](${d.links.linkedin}) · [Google Scholar](${d.links.scholar}) · [ORCID](${d.links.orcid}) · [ResearchGate](${d.links.researchgate}) · [Email](${d.links.email})
+[Portfolio Hub](${d.links.rootPortfolio}) · [Formal Portfolio](${d.links.formalPortfolio}) · [Visual Portfolio](${d.links.visualPortfolio}) · [LinkedIn](${d.links.linkedin}) · [Google Scholar](${d.links.scholar}) · [ORCID](${d.links.orcid}) · [ResearchGate](${d.links.researchgate}) · [Email](${d.links.email})
 
 [Flagship repos](#flagship-open-source--research-artifacts) · [Public labs](#public-engineering-labs) · [Published research](#selected-published-research) · [Patents & design](#published-patent-applications--industrial-design) · [Research in progress](#research-in-progress) · [Experience](#selected-experience) · [Honors](#honors--competitive-programmes) · [Capabilities](#capabilities-with-an-evidence-trail)
 
@@ -93,7 +93,7 @@ These existing application repositories remain separate from the new reference l
 
 My publication record includes an accepted journal article, eight Crossref DOI-indexed IEEE/Springer/CRC papers, and a sole-authored Research Square preprint:
 
-- **${d.acceptedJournal.title}** (*Accepted Journal Article*)<br>
+- **${d.acceptedJournal.doi?`[${d.acceptedJournal.title}](https://doi.org/${d.acceptedJournal.doi})`:d.acceptedJournal.title}** (*Peer-Reviewed Journal Article*)<br>
   ${d.acceptedJournal.authors}. ${d.acceptedJournal.venue}.
 
 ${selected.map(p=>`- **[${p.title}](https://doi.org/${p.doi})**${p.doi==="10.1109/IC-SIT63503.2024.10862667"?` · [**Best Paper Award**](${d.links.bestPaper})`:""}<br>
@@ -155,16 +155,16 @@ ${honorBullets}
 | --- | --- | --- |
 ${d.showcase.capabilities.map(c=>`| **${c.name}** | ${c.mechanism} | [${c.evidence}](${c.link}). ${c.status}. |`).join("\n")}
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=dark&amp;perline=9"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=light&amp;perline=9" alt="Python, PyTorch, TensorFlow, C++, Java, Android, Docker, Git and Linux" height="48"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=dark&amp;perline=10"><img src="https://skillicons.dev/icons?i=rust,python,pytorch,tensorflow,cpp,java,android,docker,git,linux&amp;theme=light&amp;perline=10" alt="Rust, Python, PyTorch, TensorFlow, C++, Java, Android, Docker, Git and Linux" height="48"></picture>
 
-**Languages / systems:** Python, C++, Java, TypeScript, SQL, Android, APIs and Git-based CI/CD.<br>
+**Languages / systems:** Rust, Python, C++, Java, TypeScript, SQL, Android, APIs and Git-based CI/CD.<br>
 **Models / research:** PyTorch, TensorFlow, scikit-learn, OpenCV, Qiskit, PennyLane and SeQUeNCe. Framework familiarity is not a substitute for a measured result.
 
 ## Compare notes or build together
 
 I'm interested in research conversations and collaborations around **reliable AI systems, evaluation and efficient learning/inference**. A careful failure analysis, a stronger baseline or a well-designed experiment is a good place to start.
 
-[Email](${d.links.email}) · [LinkedIn](${d.links.linkedin}) · [Scholar](${d.links.scholar}) · [ORCID](${d.links.orcid})
+[Portfolio Hub](${d.links.rootPortfolio}) · [Formal Portfolio](${d.links.formalPortfolio}) · [Visual Portfolio](${d.links.visualPortfolio}) · [Email](${d.links.email}) · [LinkedIn](${d.links.linkedin}) · [Scholar](${d.links.scholar}) · [ORCID](${d.links.orcid})
 
 <sub>Source-linked work, not a badge wall. [Visual provenance](VISUAL_SOURCES.md) · [Maintain from any machine](OPERATIONS.md) · Updated ${d.updated}.</sub>
 `;
@@ -192,7 +192,7 @@ ${d.research.map(r=>`### ${r.name}\n\n${r.detail}\n\nStatus: ${r.status}.\n`).jo
 
 ## Publications
 
-- **${d.acceptedJournal.title}**. ${d.acceptedJournal.venue}.
+- **${d.acceptedJournal.title}**. ${d.acceptedJournal.venue}.${d.acceptedJournal.doi?` [DOI](https://doi.org/${d.acceptedJournal.doi}).`:""}
 ${d.publications.map(p=>`- **${p.title}**. ${p.venue}. [DOI](https://doi.org/${p.doi}).`).join("\n")}
 - **${d.preprint.title}**. ${d.preprint.venue}. [DOI](https://doi.org/${d.preprint.doi}).
 
